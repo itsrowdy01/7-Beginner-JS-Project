@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+nav {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e1e1f0;
+  margin-right: 15px;
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+nav a:hover {
+  opacity: 1;
+}
+/* Wrapper (Main Card) */
+#wrapper {
+  width: 100%;
+  max-width: 360px;
+  padding: 28px 24px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #1d1d1f;
+  background: none;
+}
+
+/* Description */
+p {
+  font-size: 13px;
+  color: #6e6e73;
+  margin-bottom: 15px;
+}
+
+/* Guess Number Heading */
+#guess {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #1d1d1f;
+}
+
+/* Input */
+#guessField {
+  width: 100%;
+  height: 42px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e7;
+  font-size: 16px;
+  text-align: center;
+  background: #fafafa;
+}
+
+/* Input Focus */
+#guessField:focus {
+  outline: none;
+  border-color: #c7c7cc;
+  background: #fff;
+}
+
+/* Submit Button */
+#subt {
+  width: 100%;
+  height: 42px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #1d1d1f;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#subt:hover {
+  opacity: 0.85;
+}
+
+/* Restart Button */
+button {
+  width: 100%;
+  height: 40px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #d2d2d7;
+  background: #fff;
+  color: #1d1d1f;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Results */
+.lastResult,
+.guesses {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #6e6e73;
+  background: none;
+  padding: 0;
+}
